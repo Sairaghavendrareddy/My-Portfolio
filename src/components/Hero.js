@@ -157,7 +157,7 @@ const Hero = () => {
             <a href="https://github.com/Sairaghavendrareddy" target="_blank" rel="noopener noreferrer">
               <FaGithub />
             </a>
-            <a href="https://www.linkedin.com/in/sai-raghavendra-reddy-beeravalli/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/sai-raghavendra-reddy/" target="_blank" rel="noopener noreferrer">
               <FaLinkedin />
             </a>
           </motion.div>

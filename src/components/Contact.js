@@ -103,7 +103,7 @@ const Contact = () => {
                   <FaGithub />
                 </motion.a>
                 <motion.a
-                  href="https://www.linkedin.com/in/sai-raghavendra-reddy-beeravalli/"
+                  href="https://www.linkedin.com/in/sai-raghavendra-reddy/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-link"

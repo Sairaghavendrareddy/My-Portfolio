@@ -125,8 +125,7 @@ const Projects = () => {
               </div>
               <div className="project-meta">
                 <span className="project-bubble" style={{ background: project.color }} />
-                <span className="project-category">{project.category}</span>
-                <span className="project-year-tag">2024 – Present</span>
+                <span className="project-category">{project.category}</span>            
               </div>
               
               <p className="project-description">{project.description}</p>

@@ -114,7 +114,7 @@ const About = () => {
                 <i className="fab fa-github"></i> GitHub
               </motion.a>
               <motion.a
-                href="https://www.linkedin.com/in/sai-raghavendra-reddy-beeravalli/"
+                href="https://www.linkedin.com/in/sai-raghavendra-reddy/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-outline"
