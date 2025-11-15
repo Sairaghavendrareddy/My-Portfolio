@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/My-Portfolio/static/css/main.7970a04e.css",
-    "main.js": "/My-Portfolio/static/js/main.fefb64ce.js",
+    "main.js": "/My-Portfolio/static/js/main.7e9f8161.js",
     "static/media/full stack.jpg": "/My-Portfolio/static/media/full stack.f96bc075f72c40109b1c.jpg",
     "static/media/Sai_Raghavendra_Beeravalli_Resume.pdf": "/My-Portfolio/static/media/Sai_Raghavendra_Beeravalli_Resume.f29a90031f3f517714c1.pdf",
     "static/media/Sai_Raghavendra_Beeravalli.jpeg": "/My-Portfolio/static/media/Sai_Raghavendra_Beeravalli.24fcada5bb64e97e26f9.jpeg",
     "index.html": "/My-Portfolio/index.html",
     "main.7970a04e.css.map": "/My-Portfolio/static/css/main.7970a04e.css.map",
-    "main.fefb64ce.js.map": "/My-Portfolio/static/js/main.fefb64ce.js.map"
+    "main.7e9f8161.js.map": "/My-Portfolio/static/js/main.7e9f8161.js.map"
   },
   "entrypoints": [
     "static/css/main.7970a04e.css",
-    "static/js/main.fefb64ce.js"
+    "static/js/main.7e9f8161.js"
   ]
 }
